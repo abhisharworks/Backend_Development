@@ -1,6 +1,6 @@
 // ============================================================
 // Experiment 12 – Node.js, NPM, Express, Nodemon and EJS
-// Satyam Koranga | Backend Development Lab | UPES 2026
+// Abhishar Singh Fartyal | Backend Development Lab | UPES 2026
 // ============================================================
 // How to run:
 //   npm install          (installs express, ejs, nodemon)
@@ -38,7 +38,7 @@ app.use((req, res, next) => {
 app.get('/', (req, res) => {
   res.render('index', {
     title:  'Experiment 12 – Node.js & Express',
-    author: 'Satyam Koranga',
+    author: 'Abhishar Singh Fartyal',
     year:   new Date().getFullYear(),
     routes: [
       { path: '/',           desc: 'Home – EJS render' },
@@ -83,7 +83,7 @@ app.get('/json', (req, res) => {
   res.json({
     status:  'success',
     message: 'This is a JSON response from Express',
-    student: { name: 'Satyam Koranga', course: 'Backend Development', year: 2026 },
+    student: { name: 'Abhishar Singh Fartyal', course: 'Backend Development', year: 2026 },
     server:  { node: process.version, express: require('./node_modules/express/package.json').version }
   });
 });
@@ -162,7 +162,7 @@ app.post('/form', (req, res) => {
 
 // STUDENTS LIST – EJS loop demo
 const students = [
-  { id: 1, name: 'Satyam Koranga', branch: 'CSE',  marks: 95 },
+  { id: 1, name: 'Abhishar Singh Fartyal', branch: 'CSE',  marks: 95 },
   { id: 2, name: 'Priya Sharma',   branch: 'ECE',  marks: 88 },
   { id: 3, name: 'Rahul Gupta',    branch: 'CSE',  marks: 92 },
   { id: 4, name: 'Neha Singh',     branch: 'IT',   marks: 85 },

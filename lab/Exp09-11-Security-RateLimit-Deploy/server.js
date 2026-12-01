@@ -73,7 +73,7 @@ app.get('/', (req, res) => {
 // Simulated login endpoint (rate-limited strictly)
 app.post('/auth/login', authLimiter, (req, res) => {
   const { username, password } = req.body;
-  if (username === 'satyam' && password === 'password123') {
+  if (username === 'abhishar' && password === 'password123') {
     return res.json({ message: 'Login successful', token: 'demo-token-xyz' });
   }
   res.status(401).json({ error: 'Invalid credentials' });

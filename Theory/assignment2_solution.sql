@@ -1,5 +1,5 @@
 -- Assignment 2: PostgreSQL as SQL + NoSQL: Working with JSONB
--- Student: Satyam Koranga (SAP: 590017202)
+-- Student: Abhishar Singh Fartyal (SAP: 590011510)
 
 -- Task 1: Create table with fixed typed columns + JSONB
 DROP TABLE IF EXISTS products CASCADE;

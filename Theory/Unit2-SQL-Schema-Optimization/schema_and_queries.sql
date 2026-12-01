@@ -45,7 +45,7 @@ INSERT INTO departments (dept_code, dept_name) VALUES
 ('ECE', 'Electronics and Communication Engineering');
 
 INSERT INTO students (roll_no, full_name, email, dept_id) VALUES
-('590017202', 'Satyam Koranga', 'satyam@upes.ac.in', 1),
+('590011510', 'Abhishar Singh Fartyal', 'student@example.com', 1),
 ('590015937', 'Ayush Yadav', 'ayush@upes.ac.in', 1),
 ('590018104', 'Priya Sharma', 'priya@upes.ac.in', 2);
 

@@ -1,7 +1,7 @@
 // ============================================================
 // Experiment 13A – MongoDB, Mongoose & Express
 //                  User Registration & Login System
-// Satyam Koranga | Backend Development Lab | UPES 2026
+// Abhishar Singh Fartyal | Backend Development Lab | UPES 2026
 // ============================================================
 // Prerequisites:
 //   • MongoDB running locally: mongod
@@ -157,7 +157,7 @@ app.get('/', (req, res) => {
         </table>
       </div>
     </div>
-    <footer>&copy; 2026 Satyam Koranga – Exp 13A: MongoDB Auth | Backend Dev Lab</footer>
+    <footer>&copy; 2026 Abhishar Singh Fartyal – Exp 13A: MongoDB Auth | Backend Dev Lab</footer>
   </body></html>`);
 });
 
@@ -194,7 +194,7 @@ const hash = await bcrypt.hash(plainPassword, saltRounds);
 const match = await bcrypt.compare(plain, hash);</pre>
       </div>
     </div>
-    <footer>&copy; 2026 Satyam Koranga – Exp 13A</footer>
+    <footer>&copy; 2026 Abhishar Singh Fartyal – Exp 13A</footer>
   </body></html>`);
 });
 
@@ -257,7 +257,7 @@ app.get('/login', (req, res) => {
         <p style="margin-top:16px;">No account? <a href="/register">Register here</a></p>
       </div>
     </div>
-    <footer>&copy; 2026 Satyam Koranga – Exp 13A</footer>
+    <footer>&copy; 2026 Abhishar Singh Fartyal – Exp 13A</footer>
   </body></html>`);
 });
 
@@ -305,7 +305,7 @@ app.get('/dashboard', requireAuth, (req, res) => {
         <a href="/logout" class="btn red" style="display:inline-block;margin-top:16px;">🚪 Logout</a>
       </div>
     </div>
-    <footer>&copy; 2026 Satyam Koranga – Exp 13A</footer>
+    <footer>&copy; 2026 Abhishar Singh Fartyal – Exp 13A</footer>
   </body></html>`);
 });
 
@@ -346,7 +346,7 @@ app.get('/users', async (req, res) => {
           </table>
         </div>
       </div>
-      <footer>&copy; 2026 Satyam Koranga – Exp 13A</footer>
+      <footer>&copy; 2026 Abhishar Singh Fartyal – Exp 13A</footer>
     </body></html>`);
 
   } catch (err) {

@@ -13,7 +13,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // Student data
 const students = [
-  { id: 1, name: 'Satyam Koranga', branch: 'CSE', marks: 95, grade: 'A+' },
+  { id: 1, name: 'Abhishar Singh Fartyal', branch: 'CSE', marks: 95, grade: 'A+' },
   { id: 2, name: 'Priya Sharma',   branch: 'ECE', marks: 88, grade: 'A'  },
   { id: 3, name: 'Rahul Gupta',    branch: 'CSE', marks: 72, grade: 'B'  },
   { id: 4, name: 'Neha Singh',     branch: 'IT',  marks: 65, grade: 'C'  },

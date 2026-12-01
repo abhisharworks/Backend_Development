@@ -6,7 +6,7 @@ const PORT = 4003;
 app.use(express.json());
 
 const records = [
-  { id: 1, name: 'Satyam Koranga', role: 'student', department: 'CSE', cgpa: 8.9 },
+  { id: 1, name: 'Abhishar Singh Fartyal', role: 'student', department: 'CSE', cgpa: 8.9 },
   { id: 2, name: 'Dr. Prateek Raj', role: 'faculty', department: 'SoCS', cgpa: null },
   { id: 3, name: 'Ayush Yadav', role: 'student', department: 'CSE', cgpa: 8.6 }
 ];

@@ -8,7 +8,7 @@
     "dev": "nodemon server.js"
   },
   "keywords": ["mongodb", "mongoose", "express", "authentication", "bcrypt"],
-  "author": "Satyam Koranga",
+  "author": "Abhishar Singh Fartyal",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^2.4.3",

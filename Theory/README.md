@@ -1,7 +1,7 @@
 # Backend Development Theory Coursework
 
-**Student:** Satyam Koranga  
-**SAP / Roll No:** 590017202  
+**Student:** Abhishar Singh Fartyal  
+**SAP / Roll No:** 590011510  
 **Institution:** UPES, Dehradun  
 **Course Reference:** [UPES SoCS Theory Lectures](https://upessocs.github.io/#d=/Lectures/Backend%20Development/Theory)  
 **Navigation:** [Course Home](../) | [Lab Experiments](../lab/)
@@ -26,16 +26,16 @@ Seven practical code implementations spanning all five units of the Backend Deve
 
 ## Completed Assignments
 
-### 1. [Assignment 1 — Notes Application (Web Storage and JSON)](590017202_assignment1.md)
+### 1. [Assignment 1 — Notes Application (Web Storage and JSON)](590011510_assignment1.md)
 A client-side notes application built with HTML5, CSS custom properties, and vanilla JavaScript. Notes are serialized with `JSON.stringify` and stored persistently in browser `localStorage`, supporting editing, deletion, search filtering, category tags, theme switching, and JSON backup import/export.
 
-- [Written Report](590017202_assignment1.md)
+- [Written Report](590011510_assignment1.md)
 - [Open Live Notes Application](assignment1_notes_app.html)
 
 ---
 
-### 2. [Assignment 2 — PostgreSQL as SQL and NoSQL: Working with JSONB](590017202_assignment2.md)
+### 2. [Assignment 2 — PostgreSQL as SQL and NoSQL: Working with JSONB](590011510_assignment2.md)
 An investigation and implementation of semi-structured document storage inside PostgreSQL using `jsonb`. Covers binary vs text JSON storage, GIN indexing, containment (`@>`) and path (`->`, `->>`, `?`) operators, dynamic updates, and a side-by-side comparison with MongoDB.
 
-- [Written Report](590017202_assignment2.md)
+- [Written Report](590011510_assignment2.md)
 - [View SQL Script on Webpage](assignment2_viewer.html)

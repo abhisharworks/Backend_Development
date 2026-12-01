@@ -1,6 +1,6 @@
 -- ============================================================
 -- Experiment 14 – PostgreSQL: Relational Database Lab
--- Satyam Koranga | Backend Development Lab | UPES 2026
+-- Abhishar Singh Fartyal | Backend Development Lab | UPES 2026
 -- ============================================================
 -- How to run:
 --   1. Install PostgreSQL and start the service
@@ -28,7 +28,7 @@ CREATE TABLE students (
 
 -- ─── 3. INSERT – CREATE ───────────────────────────────────────
 INSERT INTO students (name, branch, email, enrollment_date, marks) VALUES
-    ('Satyam Koranga', 'CSE',  'satyam@upes.ac.in',  '2023-08-01', 95.00),
+    ('Abhishar Singh Fartyal', 'CSE',  'abhishar@upes.ac.in',  '2023-08-01', 95.00),
     ('Priya Sharma',   'ECE',  'priya@upes.ac.in',   '2023-08-01', 88.50),
     ('Rahul Gupta',    'CSE',  'rahul@upes.ac.in',   '2024-01-15', 92.00),
     ('Neha Singh',     'IT',   'neha@upes.ac.in',    '2024-01-15', 85.75),

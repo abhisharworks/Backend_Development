@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Backend Development coursework, theory units, laboratory experiments and projects by Abhishar Singh Fartyal.">
+  <title>Backend Development – UPES 2026 | Abhishar Singh Fartyal</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0d1117; --panel:#161b22; --line:#30363d; --text:#e6edf3; --muted:#9da7b3; --link:#58a6ff; --green:#3fb950; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    .wrap { width:min(1060px, calc(100% - 36px)); margin:0 auto; }
+    header { padding:54px 0 34px; border-bottom:1px solid var(--line); }
+    h1 { margin:0 0 12px; font-size:clamp(2rem,5vw,3.2rem); line-height:1.15; letter-spacing:-.035em; }
+    .sub { color:var(--muted); margin:0; }
+    .meta { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:24px; color:var(--muted); }
+    .meta strong { color:var(--text); }
+    a { color:var(--link); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .hero { padding:30px 0 10px; }
+    .hero p { max-width:760px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; padding:18px 0 42px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px; }
+    .card h2 { margin:0 0 8px; font-size:1.2rem; }
+    .card p { margin:0 0 18px; color:var(--muted); }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn { display:inline-block; padding:9px 13px; border:1px solid var(--line); border-radius:8px; font-weight:600; }
+    .btn.primary { background:#238636; color:white; border-color:#238636; }
+    h2.section { font-size:1.35rem; margin:26px 0 8px; }
+    .links { display:flex; flex-wrap:wrap; gap:12px 20px; padding:10px 0 40px; }
+    footer { border-top:1px solid var(--line); padding:22px 0 34px; color:var(--muted); font-size:.9rem; }
+    @media(max-width:600px) { header { padding-top:36px; } .meta { display:grid; gap:4px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Backend Development – UPES 2026</h1>
+      <p class="sub">Coursework, practicals, assignments and backend projects</p>
+      <div class="meta">
+        <span><strong>Author:</strong> Abhishar Singh Fartyal</span>
+        <span><strong>SAP / Roll No:</strong> 590011510</span>
+        <span><strong>Course:</strong> Backend Development | UPES, Dehradun</span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h2 class="section">Welcome to my Backend Development portal</h2>
+      <p>This portal brings together my theory coursework, laboratory experiments, assignments and projects. Browse the source files and open the practical demos below.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/abhisharworks/Backend_Development">View GitHub Repository</a>
+        <a class="btn" href="https://github.com/abhisharworks/Backend_Development/blob/main/README.md">Read Full Documentation</a>
+      </div>
+    </section>
+    <section class="grid" aria-label="Coursework sections">
+      <article class="card">
+        <h2>Theory & Assignments</h2>
+        <p>Unit-wise implementations for sessions, APIs, SQL, caching, Docker, CI/CD, microservices and serverless computing.</p>
+        <a class="btn" href="https://github.com/abhisharworks/Backend_Development/tree/main/Theory">Browse Theory Folder</a>
+      </article>
+      <article class="card">
+        <h2>Laboratory Experiments</h2>
+        <p>HTML5, CSS, responsive design, Express middleware, EJS, REST APIs, authentication, security and real-time chat.</p>
+        <a class="btn" href="https://github.com/abhisharworks/Backend_Development/tree/main/lab">Browse Lab Folder</a>
+      </article>
+      <article class="card">
+        <h2>Content Management System</h2>
+        <p>A Flask, PyMongo and Jinja2-based CMS project with templates, screenshots and setup documentation.</p>
+        <a class="btn" href="https://github.com/abhisharworks/Backend_Development/tree/main/lab/cms">Explore CMS Project</a>
+      </article>
+    </section>
+    <h2 class="section">Practical demos</h2>
+    <nav class="links" aria-label="Practical demos">
+      <a href="./lab/ExpHTML5/index.html">HTML5</a>
+      <a href="./lab/CSS/index.html">CSS</a>
+      <a href="./lab/ExpResponsive/index.html">Responsive Design</a>
+      <a href="./lab/Exp15-Realtime-Chat-SocketIO/public/index.html">Socket.IO Chat</a>
+      <a href="./Theory/Unit1-Sessions-Cookies-API/demo.html">Theory Unit 1</a>
+      <a href="./Theory/Unit2-REST-Versioning-RBAC/demo.html">Theory Unit 2 – REST & RBAC</a>
+      <a href="./Theory/Unit3-Caching-ThirdParty-API/demo.html">Theory Unit 3 – Caching</a>
+      <a href="./Theory/Unit4-Docker-CICD-Monitoring/demo.html">Theory Unit 4 – Docker & CI/CD</a>
+      <a href="./Theory/Unit5-Microservices-Discovery/demo.html">Theory Unit 5 – Microservices</a>
+      <a href="./Theory/Unit5-Serverless-Profiling/demo.html">Theory Unit 5 – Serverless</a>
+    </nav>
+  </main>
+  <footer><div class="wrap">© 2026 Abhishar Singh Fartyal · Backend Development · UPES Dehradun</div></footer>
+</body>
+</html>

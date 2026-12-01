@@ -63,7 +63,7 @@ The server will start on **http://localhost:3007**.
 # 1. Log in to retrieve a signed token
 curl -X POST http://localhost:3007/auth/login \
   -H "Content-Type: application/json" \
-  -d "{\"username\":\"satyam\",\"password\":\"password123\"}"
+  -d "{\"username\":\"abhishar\",\"password\":\"password123\"}"
 
 # 2. Access the protected profile route using the token
 curl -H "Authorization: Bearer <TOKEN>" http://localhost:3007/auth/me

@@ -45,5 +45,5 @@ curl -H "x-auth-token: secret123" http://localhost:3004/private-data
 # POST endpoint with JSON body
 curl -X POST http://localhost:3004/echo \
   -H "Content-Type: application/json" \
-  -d "{\"name\":\"Satyam\"}"
+  -d "{\"name\":\"Abhishar\"}"
 ```

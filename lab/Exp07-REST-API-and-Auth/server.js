@@ -23,7 +23,7 @@ let nextId = 4;
 
 // Hardcoded users (in real apps use a DB)
 const users = [
-  { id: 1, username: 'satyam', passwordHash: bcrypt.hashSync('password123', 10), role: 'admin' },
+  { id: 1, username: 'abhishar', passwordHash: bcrypt.hashSync('password123', 10), role: 'admin' },
 ];
 
 // ─── Middleware: JWT Auth Guard ───────────────────────────────────────────────

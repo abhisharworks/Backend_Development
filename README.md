@@ -1,9 +1,9 @@
 # Backend Development – UPES 2026
 
-**Author:** Satyam Koranga  
-**SAP / Roll No:** 590017202  
+**Author:** Abhishar Singh Fartyal  
+**SAP / Roll No:** 590011510  
 **Course:** Backend Development | UPES, Dehradun  
-**Live Portal:** [https://satyam-x-10.github.io/Backend-Development/](https://satyam-x-10.github.io/Backend-Development/)
+**Live Portal:** [https://abhisharworks.github.io/Backend_Development/](https://abhisharworks.github.io/Backend_Development/)
 
 ---
 
@@ -44,8 +44,8 @@ Includes seven unit-wise backend implementations spanning Units 1 through 5 alon
 - **Unit 4:** [Docker, CI/CD Pipeline and Health Monitoring](Theory/Unit4-Docker-CICD-Monitoring/demo.html) ([Docs](Theory/Unit4-Docker-CICD-Monitoring/))
 - **Unit 5:** [Microservices Service Discovery and Async Events](Theory/Unit5-Microservices-Discovery/demo.html) ([Docs](Theory/Unit5-Microservices-Discovery/))
 - **Unit 5:** [Serverless FaaS and Performance Profiling](Theory/Unit5-Serverless-Profiling/demo.html) ([Docs](Theory/Unit5-Serverless-Profiling/))
-- **Assignment 1:** [Notes Application Report](Theory/590017202_assignment1.md) and [Live Notes App](Theory/assignment1_notes_app.html)
-- **Assignment 2:** [PostgreSQL JSONB Report](Theory/590017202_assignment2.md) and [SQL Script Viewer](Theory/assignment2_viewer.html)
+- **Assignment 1:** [Notes Application Report](Theory/590011510_assignment1.md) and [Live Notes App](Theory/assignment1_notes_app.html)
+- **Assignment 2:** [PostgreSQL JSONB Report](Theory/590011510_assignment2.md) and [SQL Script Viewer](Theory/assignment2_viewer.html)
 
 Open the [Theory Coursework Index](Theory/) for full details across all units.
 
@@ -65,9 +65,9 @@ Open the [CMS Project Page](lab/cms/) for route tables, schema design, output ca
 
 A containerized Student Management API built with FastAPI, tested automatically with pytest, and deployed through a GitHub Actions CI/CD pipeline to Docker Hub.
 
-- **Repository:** [satyam-x-10/DockerAPI](https://github.com/satyam-x-10/DockerAPI)
-- **Docker Hub Image:** [satyamm10/fastapi-app](https://hub.docker.com/r/satyamm10/fastapi-app)
-- **Live Hosted URL:** [Student Management API](https://dockerapi-satyam.onrender.com/)
+- **GitHub profile:** [abhisharworks](https://github.com/abhisharworks) — add your DockerAPI repository link here when it is available.
+- **Docker Hub Image:** Add your published Docker Hub image URL here.
+- **Live Hosted URL:** Add your deployed Student Management API URL here.
 
 ### What Was Implemented
 

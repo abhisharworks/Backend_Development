@@ -1,7 +1,7 @@
 # Backend Development Laboratory Experiments
 
-**Student:** Satyam Koranga ([@satyam-x-10](https://github.com/satyam-x-10))  
-**SAP / Roll No:** 590017202  
+**Student:** Abhishar Singh Fartyal ([@abhisharworks](https://github.com/abhisharworks))  
+**SAP / Roll No:** 590011510  
 **Institution:** UPES, Dehradun  
 **Course Reference:** [UPES SoCS Backend Development Lab Manual](https://upessocs.github.io/#dir=/Lectures/Backend%20Development/Lab/&file=list.txt)
 
